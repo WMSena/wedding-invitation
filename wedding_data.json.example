@@ -1,0 +1,70 @@
+{
+  "couple": {
+    "groomName": "Rendy Afrizal Firmanyash Simbolon",
+    "groomShort": "Rendy",
+    "brideName": "Bronya Alexeievna Zaychik",
+    "brideShort": "Bronya",
+    "groomInstagram": "rendy_afrzl",
+    "brideInstagram": "bronya.zaychik"
+  },
+  "parents": {
+    "groomFather": "Bapak Nya Rendy",
+    "groomMother": "Ibu Nya Rendy",
+    "brideFather": "Bapak Alexei Sydavich Zaitsev",
+    "brideMother": "Ibu Alexandra Pavlovna Zaychik"
+  },
+  "quran": {
+    "arabic": "وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ۚ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِّقَوْمٍ يَتَفَكَّرُونَ",
+    "arabicGreeting": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+    "translation": "Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu pasangan dari jenismu sendiri, supaya kamu mendapat ketenangan dan ketentraman dari padanya, dan menjadikan di antaramu rasa kasih dan sayang. Sesungguhnya yang demikian itu benar-benar terdapat tanda-tanda bagi kaum yang berfikir.",
+    "verse": "QS. Ar-Rum: 21",
+    "greeting": "Bismillahirrahmanirrahim"
+  },
+  "date": {
+    "iso": "2027-01-11T08:00:00+07:00",
+    "display": "Sabtu, 11 Januari 2027"
+},
+  "events": [
+    {
+      "title": "Akad Nikah",
+      "time": "08.00 - 10.00 WIB",
+      "location": "Java Ballroom, Hotel The Westin Jakarta",
+      "address": "Jl. H.R. Rasuna Said Blok C No.22A, Jakarta Selatan",
+      "mapsUrl": "https://maps.app.goo.gl/ZKQ3fPC32F9YZVxa8"
+    },
+    {
+      "title": "Resepsi",
+      "time": "11.00 - 14.00 WIB",
+      "location": "Java Ballroom, Hotel The Westin Jakarta",
+      "address": "Jl. H.R. Rasuna Said Blok C No.22A, Jakarta Selatan",
+      "mapsUrl": "https://maps.app.goo.gl/ZKQ3fPC32F9YZVxa8"
+    }
+  ],
+  "liveStreaming": {
+    "platform": "Instagram Live",
+    "link": "https://www.instagram.com/rendy_afrzl?avpt=NzVpc3g3c3pqMHVy"
+  },
+  "loveStory": [
+    { "title": "Perkenalan", "date": "03 Januari 2022", "text": "Kami dipertemukan di kampus, dari teman diskusi menjadi teman seperjuangan." },
+    { "title": "Lamaran", "date": "14 Juni 2024", "text": "Dengan izin kedua orang tua, kami memutuskan untuk melangkah lebih serius." },
+    { "title": "Pernikahan", "date": "11 Januari 2027", "text": "Insya Allah, kami akan mengikat janji suci di hadapan Allah dan keluarga." }
+  ],
+  "photos": {
+    "hero": "assets/photos/hero.jpg"
+  },
+  "gallery": [
+    "assets/photos/gallery-1.jpg",
+    "assets/photos/gallery-2.jpg",
+    "assets/photos/gallery-3.jpg",
+    "assets/photos/gallery-4.jpg",
+    "assets/photos/gallery-5.jpg",
+    "assets/photos/gallery-6.jpg"
+  ],
+  "giftOptions": [
+    { "bank": "BCA", "account": "1234567890", "name": "Rendy Afrizal Firmanyash Simbolon" },
+    { "bank": "BRI", "account": "0987654321", "name": "Bronya Alexeievna Zaychik" }
+  ],
+  "music": {
+    "file": "assets/music/background.mp3"
+  }
+}

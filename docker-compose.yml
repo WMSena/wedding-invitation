@@ -1,0 +1,10 @@
+services:
+  wedding-invitation:
+    build: .
+    ports:
+      - "30011:30011"
+    environment:
+      - PORT=30011
+    volumes:
+      - ./comments.json:/app/comments.json
+    restart: unless-stopped

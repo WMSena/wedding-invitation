@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Undangan Pernikahan Andika & Aisyah</title>
+  <meta name="description" content="Undangan pernikahan Andika Pratama & Aisyah Nur Fadhilah — Senin, 27 Juli 2025" />
+  <meta property="og:image" content="assets/photos/og-image.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #1C1917;
+      --paper: #FAF7F2;
+      --stone: #E7E0D6;
+      --moss: #2F4A3A;
+      --gold: #B8860B;
+      --rose: #9C3D54;
+      --step-0: 0.8rem; --step-1: 1rem; --step-2: 1.25rem; --step-3: 1.5625rem;
+      --step-4: 1.953rem; --step-5: 2.441rem; --step-6: 3.052rem; --step-7: 3.815rem;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Plus Jakarta Sans', sans-serif; background: var(--paper); color: var(--ink); line-height: 1.5; overflow-x: hidden; }
+    h1, h2, h3 { font-family: 'Fraunces', serif; font-weight: 600; }
+    .container { width: 100%; max-width: 760px; margin: 0 auto; padding: 0 clamp(1.25rem, 5vw, 3rem); }
+    /* Ornament */
+    .ornament { text-align: center; color: var(--gold); font-size: 1.6rem; letter-spacing: 0.6rem; margin: 1rem 0; opacity: 0.85; }
+    .ornament-line { display: flex; align-items: center; gap: 1rem; margin: 1.5rem 0; color: var(--gold); }
+    .ornament-line::before, .ornament-line::after { content: ''; flex: 1; height: 1px; background: linear-gradient(to right, transparent, var(--gold), transparent); }
+    /* Hero */
+    .hero {
+      min-height: 100vh; position: relative; display: flex; align-items: center; justify-content: center;
+      text-align: center; padding: 2rem 1rem; overflow: hidden;
+      background: url('assets/photos/og-image.jpg') center/cover no-repeat;
+    }
+    .hero::before { content: ''; position: absolute; inset: 0; background: rgba(28,25,23,0.55); }
+    .hero-inner { position: relative; z-index: 2; color: #fff; max-width: 760px; width: 100%; }
+    .hero .the-wedding { font-size: var(--step-0); letter-spacing: 0.3em; color: var(--gold); margin-bottom: 0.5rem; }
+    .hero-names { font-family: 'Fraunces', serif; font-size: clamp(2.6rem, 9vw, 5rem); line-height: 1.05; color: #fff; text-shadow: 0 2px 12px rgba(0,0,0,0.4); }
+    .hero-date { font-size: var(--step-2); color: #f5e9d0; margin-top: 0.75rem; }
+    .countdown { display: flex; gap: clamp(0.5rem, 2vw, 1.5rem); margin: 2rem auto; justify-content: center; align-items: baseline; flex-wrap: wrap; }
+    .countdown-item { display: flex; flex-direction: column; align-items: center; min-width: 60px; }
+    .countdown-num { font-family: 'Fraunces', serif; font-size: clamp(2rem, 6vw, 3.5rem); color: var(--gold); line-height: 1; text-shadow: 0 2px 8px rgba(0,0,0,0.4); }
+    .countdown-label { font-size: var(--step-0); color: #f5e9d0; margin-top: 0.25rem; }
+    .countdown-sep { font-family: 'Fraunces', serif; font-size: clamp(2rem, 6vw, 3.5rem); color: rgba(255,255,255,0.5); align-self: center; }
+    .hero-actions { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin-top: 1.5rem; }
+    .btn-open { background: var(--rose); color: #fff; border: none; padding: 0.9rem 2.2rem; font-size: var(--step-1); font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 600; border-radius: 999px; cursor: pointer; transition: transform 0.2s, background 0.2s; }
+    .btn-open:hover { background: #8a3448; transform: translateY(-2px); }
+    .btn-open:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+    .btn-calendar { background: transparent; color: #fff; border: 1px solid rgba(255,255,255,0.6); padding: 0.9rem 2.2rem; font-size: var(--step-1); font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 600; border-radius: 999px; cursor: pointer; text-decoration: none; display: inline-block; }
+    .btn-calendar:hover { background: rgba(255,255,255,0.15); }
+    /* Sections */
+    .section { padding: 4rem 0; }
+    .section-band { background: var(--stone); }
+    .section h2 { font-size: var(--step-5); color: var(--moss); margin-bottom: 1.5rem; text-align: center; }
+    .section p { font-size: var(--step-1); }
+    .photo-placeholder { background: #fff; border: 1px dashed var(--stone); padding: 3rem 1rem; text-align: center; color: #888; font-size: var(--step-0); border-radius: 8px; }
+    .photo-img { width: 100%; border-radius: 12px; display: block; object-fit: cover; }
+    .photo-img.portrait { aspect-ratio: 4/5; }
+    /* Couple */
+    .couple-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 1rem; }
+    @media (max-width: 600px) { .couple-grid { grid-template-columns: 1fr; } }
+    .couple-card { text-align: center; }
+    .couple-card img { width: 100%; max-width: 280px; aspect-ratio: 4/5; object-fit: cover; border-radius: 12px; margin-bottom: 1rem; }
+    .couple-card h3 { font-size: var(--step-3); color: var(--moss); }
+    .couple-card p { font-size: var(--step-0); color: #555; }
+    .couple-card .ig { color: var(--rose); font-size: var(--step-0); }
+    /* Quran */
+    .quran-arabic { font-family: 'Amiri', serif; font-size: var(--step-4); direction: rtl; text-align: right; color: var(--moss); line-height: 1.9; margin: 1.5rem 0; }
+    .quran-translation { font-style: italic; font-size: var(--step-2); color: var(--ink); line-height: 1.7; }
+    .quran-citation { font-size: var(--step-0); color: var(--gold); margin-top: 1rem; font-weight: 600; }
+    .quran-greeting { font-family: 'Fraunces', serif; font-size: var(--step-4); color: var(--moss); margin-bottom: 1rem; text-align: center; }
+    /* Schedule */
+    .event { padding: 1.5rem 0; border-bottom: 1px solid rgba(0,0,0,0.08); }
+    .event:last-child { border-bottom: none; }
+    .event-title { font-family: 'Fraunces', serif; font-size: var(--step-3); color: var(--moss); }
+    .event-time { font-size: var(--step-1); color: var(--gold); font-weight: 600; margin: 0.25rem 0; }
+    .event-loc { font-size: var(--step-1); font-weight: 500; }
+    .event-addr { font-size: var(--step-0); color: #555; }
+    .event a { color: var(--rose); text-decoration: none; font-weight: 600; font-size: var(--step-0); }
+    .event a:hover { text-decoration: underline; }
+    /* Gallery */
+    .gallery { columns: 2; column-gap: 0.75rem; }
+    .gallery img { width: 100%; margin-bottom: 0.75rem; border-radius: 8px; display: block; break-inside: avoid; }
+    @media (min-width: 640px) { .gallery { columns: 3; } }
+    /* Gift */
+    .gift-row { display: flex; justify-content: space-between; align-items: center; padding: 1rem 0; border-bottom: 1px solid rgba(0,0,0,0.08); gap: 1rem; flex-wrap: wrap; }
+    .gift-row:last-child { border-bottom: none; }
+    .gift-bank { font-weight: 700; color: var(--moss); font-size: var(--step-2); }
+    .gift-name { font-size: var(--step-0); color: #555; }
+    .gift-account { font-family: 'Plus Jakarta Sans', monospace; font-variant-numeric: tabular-nums; font-size: var(--step-2); }
+    .btn-copy { background: var(--moss); color: #fff; border: none; padding: 0.5rem 1rem; border-radius: 999px; cursor: pointer; font-size: var(--step-0); font-weight: 600; }
+    .btn-copy:hover { background: #243a2d; }
+    .btn-copy.copied { background: var(--gold); }
+    /* RSVP */
+    .rsvp-card { background: #fff; padding: 2rem; border-radius: 12px; box-shadow: 0 8px 30px rgba(0,0,0,0.12); }
+    .rsvp-form .form-group { margin-bottom: 1.5rem; }
+    .rsvp-form label { display: block; margin-bottom: 0.4rem; font-weight: 600; color: var(--moss); font-size: var(--step-0); }
+    .rsvp-form input, .rsvp-form select, .rsvp-form textarea { width: 100%; padding: 0.7rem 0; border: none; border-bottom: 2px solid var(--stone); background: transparent; font-family: inherit; font-size: var(--step-1); color: var(--ink); }
+    .rsvp-form input:focus, .rsvp-form select:focus, .rsvp-form textarea:focus { outline: none; border-bottom-color: var(--gold); }
+    .rsvp-form textarea { min-height: 100px; resize: vertical; }
+    .rsvp-form button { background: var(--rose); color: #fff; border: none; padding: 0.9rem 2rem; font-size: var(--step-1); font-weight: 600; border-radius: 999px; cursor: pointer; }
+    .rsvp-form button:hover { background: #8a3448; }
+    .rsvp-success { color: var(--moss); font-weight: 600; padding: 1rem 0; }
+    /* Comments */
+    .comment-list { margin-top: 2rem; }
+    .comment { padding: 1rem 0; border-bottom: 1px solid rgba(0,0,0,0.08); }
+    .comment-name { font-weight: 700; color: var(--moss); font-size: var(--step-1); }
+    .comment-msg { font-size: var(--step-1); margin-top: 0.25rem; }
+    .comment-date { font-size: var(--step-0); color: #888; }
+    /* Love story */
+    .timeline { position: relative; padding-left: 1.5rem; }
+    .timeline::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 1px; background: var(--stone); }
+    .timeline-item { position: relative; padding-bottom: 1.5rem; }
+    .timeline-item::before { content: ''; position: absolute; left: -1.55rem; top: 0.4rem; width: 9px; height: 9px; border-radius: 50%; background: var(--gold); }
+    .timeline-title { font-family: 'Fraunces', serif; font-size: var(--step-2); color: var(--moss); }
+    .timeline-date { font-size: var(--step-0); color: var(--gold); font-weight: 600; }
+    .timeline-text { font-size: var(--step-1); margin-top: 0.25rem; }
+    /* Floating nav */
+    .float-nav { position: fixed; bottom: 1.5rem; right: 1.5rem; display: none; flex-direction: column; gap: 0.5rem; z-index: 50; }
+    .float-nav.visible { display: flex; }
+    .float-nav a, .float-nav button { background: var(--moss); color: #fff; border: none; width: 44px; height: 44px; border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; text-decoration: none; font-size: 1.1rem; }
+    .float-nav a:hover, .float-nav button:hover { background: #243a2d; }
+    footer { padding: 3rem 0; text-align: center; font-size: var(--step-0); color: #555; }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+    .hidden-section { display: none; }
+  /* Botanical corner accents */
+  .botanical { position: absolute; pointer-events: none; z-index: 0; opacity: 0.16; }
+  .botanical svg { width: 100%; height: 100%; }
+  .botanical.tl { top: -20px; left: -20px; width: 200px; height: 200px; }
+  .botanical.br { bottom: -20px; right: -20px; width: 240px; height: 240px; transform: rotate(180deg); }
+  section { position: relative; overflow: hidden; }
+  .section .container, .hero-inner { position: relative; z-index: 1; }
+  </style>
+</head>
+<body>
+
+  <!-- Hero -->
+  <section class="hero" id="heroSection">
+    <div class="botanical tl"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><g stroke="#2F4A3A" stroke-width="1.2" fill="#2F4A3A" opacity="0.7"><path d="M100 190 Q 30 150 40 80 Q 50 30 100 10 Q 150 30 160 80 Q 170 150 100 190 Z" opacity="0.55"/><line x1="100" y1="190" x2="100" y2="10" stroke="#1C1917" stroke-width="1" opacity="0.6"/><line x1="100" y1="160" x2="60" y2="110" stroke="#1C1917" stroke-width="0.8" opacity="0.5"/><line x1="100" y1="160" x2="140" y2="110" stroke="#1C1917" stroke-width="0.8" opacity="0.5"/><line x1="100" y1="120" x2="70" y2="80" stroke="#1C1917" stroke-width="0.8" opacity="0.5"/><line x1="100" y1="120" x2="130" y2="80" stroke="#1C1917" stroke-width="0.8" opacity="0.5"/><circle cx="100" cy="10" r="3" fill="#B8860B"/></g></svg></div>
+    <div class="botanical br"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><g stroke="#2F4A3A" stroke-width="1.2" fill="#2F4A3A" opacity="0.7"><path d="M100 190 Q 30 150 40 80 Q 50 30 100 10 Q 150 30 160 80 Q 170 150 100 190 Z" opacity="0.55"/><line x1="100" y1="190" x2="100" y2="10" stroke="#1C1917" stroke-width="1" opacity="0.6"/><line x1="100" y1="160" x2="60" y2="110" stroke="#1C1917" stroke-width="0.8" opacity="0.5"/><line x1="100" y1="160" x2="140" y2="110" stroke="#1C1917" stroke-width="0.8" opacity="0.5"/><circle cx="100" cy="10" r="3" fill="#B8860B"/></g></svg></div>
+    <div class="hero-inner">
+      <p class="the-wedding">THE WEDDING OF</p>
+      <h1 class="hero-names" id="heroCouple">Andika & Aisyah</h1>
+      <p class="hero-date" id="heroDate">Senin, 27 Juli 2025</p>
+      <div class="ornament">✦ ✦ ✦</div>
+      <div class="countdown">
+        <div class="countdown-item"><span class="countdown-num" id="days">00</span><span class="countdown-label">Hari</span></div>
+        <span class="countdown-sep">:</span>
+        <div class="countdown-item"><span class="countdown-num" id="hours">00</span><span class="countdown-label">Jam</span></div>
+        <span class="countdown-sep">:</span>
+        <div class="countdown-item"><span class="countdown-num" id="minutes">00</span><span class="countdown-label">Menit</span></div>
+        <span class="countdown-sep">:</span>
+        <div class="countdown-item"><span class="countdown-num" id="seconds">00</span><span class="countdown-label">Detik</span></div>
+      </div>
+      <div class="hero-actions">
+        <button class="btn-open" id="openInvitationBtn">Lihat Undangan</button>
+        <a class="btn-calendar" id="calendarBtn" href="#" target="_blank" rel="noopener">Simpan Tanggal</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="float-nav" id="floatNav">
+    <a href="#coupleSection" title="Mempelai"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></a>
+    <a href="#scheduleSection" title="Jadwal">📅</a>
+    <a href="#gallerySection" title="Galeri">🖼</a>
+    <a href="#giftSection" title="Hadiah">🎁</a>
+    <a href="#rsvpSection" title="RSVP">✉</a>
+    <button id="musicToggle" title="Musik">♪</button>
+  </div>
+
+  <!-- Couple -->
+  <section class="section hidden-section" id="coupleSection">
+    <div class="botanical tl"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><g stroke="#2F4A3A" stroke-width="1.2" fill="#2F4A3A" opacity="0.7"><path d="M100 190 Q 30 150 40 80 Q 50 30 100 10 Q 150 30 160 80 Q 170 150 100 190 Z" opacity="0.55"/><circle cx="100" cy="10" r="3" fill="#B8860B"/></g></svg></div>
+    <div class="botanical br"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><g stroke="#2F4A3A" stroke-width="1.2" fill="#2F4A3A" opacity="0.7"><path d="M100 190 Q 30 150 40 80 Q 50 30 100 10 Q 150 30 160 80 Q 170 150 100 190 Z" opacity="0.55"/><circle cx="100" cy="10" r="3" fill="#B8860B"/></g></svg></div>
+    <div class="container" style="text-align:center;">
+      <p style="font-size:var(--step-0);letter-spacing:0.2em;color:var(--moss);">THE BRIDE & GROOM</p>
+      <h2>Mempelai</h2>
+      <div class="ornament-line"><span>❦</span></div>
+      <div class="couple-grid" id="coupleGrid"></div>
+    </div>
+  </section>
+
+  <!-- Quran -->
+  <section class="section section-band hidden-section" id="quranSection">
+    <div class="botanical tl"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><g stroke="#2F4A3A" stroke-width="1.2" fill="#2F4A3A" opacity="0.7"><path d="M100 190 Q 30 150 40 80 Q 50 30 100 10 Q 150 30 160 80 Q 170 150 100 190 Z" opacity="0.55"/><circle cx="100" cy="10" r="3" fill="#B8860B"/></g></svg></div>
+    <div class="botanical br"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><g stroke="#2F4A3A" stroke-width="1.2" fill="#2F4A3A" opacity="0.7"><path d="M100 190 Q 30 150 40 80 Q 50 30 100 10 Q 150 30 160 80 Q 170 150 100 190 Z" opacity="0.55"/><circle cx="100" cy="10" r="3" fill="#B8860B"/></g></svg></div>
+    <div class="container">
+      <h2 style="text-align:center;">Doa Pernikahan</h2>
+      <div class="ornament-line"><span>❦</span></div>
+      <p class="quran-greeting" id="quranGreeting"></p>
+      <p class="quran-arabic" id="quranArabic" lang="ar" dir="rtl"></p>
+      <p class="quran-translation" id="quranTranslation"></p>
+      <p class="quran-citation" id="quranCitation"></p>
+    </div>
+  </section>
+
+  <!-- Schedule -->
+  <section class="section hidden-section" id="scheduleSection">
+    <div class="botanical tl"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><g stroke="#2F4A3A" stroke-width="1.2" fill="#2F4A3A" opacity="0.7"><path d="M100 190 Q 30 150 40 80 Q 50 30 100 10 Q 150 30 160 80 Q 170 150 100 190 Z" opacity="0.55"/><circle cx="100" cy="10" r="3" fill="#B8860B"/></g></svg></div>
+    <div class="botanical br"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><g stroke="#2F4A3A" stroke-width="1.2" fill="#2F4A3A" opacity="0.7"><path d="M100 190 Q 30 150 40 80 Q 50 30 100 10 Q 150 30 160 80 Q 170 150 100 190 Z" opacity="0.55"/><circle cx="100" cy="10" r="3" fill="#B8860B"/></g></svg></div>
+    <div class="container">
+      <h2>Jadwal Pernikahan</h2>
+      <div class="ornament-line"><span>❦</span></div>
+      <div id="scheduleGrid"></div>
+    </div>
+  </section>
+
+  <!-- Love Story -->
+  <section class="section section-band hidden-section" id="storySection">
+    <div class="botanical tl"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><g stroke="#2F4A3A" stroke-width="1.2" fill="#2F4A3A" opacity="0.7"><path d="M100 190 Q 30 150 40 80 Q 50 30 100 10 Q 150 30 160 80 Q 170 150 100 190 Z" opacity="0.55"/><circle cx="100" cy="10" r="3" fill="#B8860B"/></g></svg></div>
+    <div class="botanical br"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><g stroke="#2F4A3A" stroke-width="1.2" fill="#2F4A3A" opacity="0.7"><path d="M100 190 Q 30 150 40 80 Q 50 30 100 10 Q 150 30 160 80 Q 170 150 100 190 Z" opacity="0.55"/><circle cx="100" cy="10" r="3" fill="#B8860B"/></g></svg></div>
+    <div class="container">
+      <h2>Kisah Cinta</h2>
+      <div class="ornament-line"><span>❦</span></div>
+      <div class="timeline" id="storyTimeline"></div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="section hidden-section" id="gallerySection">
+    <div class="botanical tl"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><g stroke="#2F4A3A" stroke-width="1.2" fill="#2F4A3A" opacity="0.7"><path d="M100 190 Q 30 150 40 80 Q 50 30 100 10 Q 150 30 160 80 Q 170 150 100 190 Z" opacity="0.55"/><circle cx="100" cy="10" r="3" fill="#B8860B"/></g></svg></div>
+    <div class="botanical br"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><g stroke="#2F4A3A" stroke-width="1.2" fill="#2F4A3A" opacity="0.7"><path d="M100 190 Q 30 150 40 80 Q 50 30 100 10 Q 150 30 160 80 Q 170 150 100 190 Z" opacity="0.55"/><circle cx="100" cy="10" r="3" fill="#B8860B"/></g></svg></div>
+    <div class="container">
+      <h2>Galeri</h2>
+      <div class="ornament-line"><span>❦</span></div>
+      <div class="gallery" id="galleryGrid"></div>
+    </div>
+  </section>
+
+  <!-- Gift -->
+  <section class="section section-band hidden-section" id="giftSection">
+    <div class="botanical tl"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><g stroke="#2F4A3A" stroke-width="1.2" fill="#2F4A3A" opacity="0.7"><path d="M100 190 Q 30 150 40 80 Q 50 30 100 10 Q 150 30 160 80 Q 170 150 100 190 Z" opacity="0.55"/><circle cx="100" cy="10" r="3" fill="#B8860B"/></g></svg></div>
+    <div class="botanical br"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><g stroke="#2F4A3A" stroke-width="1.2" fill="#2F4A3A" opacity="0.7"><path d="M100 190 Q 30 150 40 80 Q 50 30 100 10 Q 150 30 160 80 Q 170 150 100 190 Z" opacity="0.55"/><circle cx="100" cy="10" r="3" fill="#B8860B"/></g></svg></div>
+    <div class="container">
+      <h2>Hadiah Pernikahan</h2>
+      <div class="ornament-line"><span>❦</span></div>
+      <p style="text-align:center;margin-bottom:1rem;">Anda dapat memberikan hadiah melalui rekening berikut:</p>
+      <div id="giftGrid"></div>
+    </div>
+  </section>
+
+  <!-- RSVP -->
+  <section class="section hidden-section" id="rsvpSection">
+    <div class="botanical tl"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><g stroke="#2F4A3A" stroke-width="1.2" fill="#2F4A3A" opacity="0.7"><path d="M100 190 Q 30 150 40 80 Q 50 30 100 10 Q 150 30 160 80 Q 170 150 100 190 Z" opacity="0.55"/><circle cx="100" cy="10" r="3" fill="#B8860B"/></g></svg></div>
+    <div class="botanical br"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><g stroke="#2F4A3A" stroke-width="1.2" fill="#2F4A3A" opacity="0.7"><path d="M100 190 Q 30 150 40 80 Q 50 30 100 10 Q 150 30 160 80 Q 170 150 100 190 Z" opacity="0.55"/><circle cx="100" cy="10" r="3" fill="#B8860B"/></g></svg></div>
+    <div class="container">
+      <h2>Konfirmasi Kehadiran</h2>
+      <div class="ornament-line"><span>❦</span></div>
+      <div class="rsvp-card">
+        <form class="rsvp-form" id="rsvpForm">
+          <div class="form-group">
+            <label for="guestName">Nama Anda</label>
+            <input type="text" id="guestName" required placeholder="Nama lengkap">
+          </div>
+          <div class="form-group">
+            <label for="attendance">Kehadiran Anda</label>
+            <select id="attendance" required>
+              <option value="">Pilih Satu</option>
+              <option value="hadir">Hadir</option>
+              <option value="tidak_hadir">Tidak Hadir</option>
+              <option value="masih_ragu">Masih Ragu</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="specialMessage">Ucapkan Selamat</label>
+            <textarea id="specialMessage" placeholder="Tulis ucapan selamat..."></textarea>
+          </div>
+          <button type="submit">Kirim Konfirmasi</button>
+        </form>
+        <div id="rsvpSuccess" class="rsvp-success" style="display:none;">Terima kasih! Konfirmasi Anda telah kami terima.</div>
+      </div>
+      <div class="comment-list" id="commentList"></div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="ornament">✦ ✦ ✦</div>
+      <p id="footerNames">Rendy Afrizal Firmanyash Simbolon & Bronya Alexeievna Zaychik</p>
+      <p id="footerDate">Sabtu, 11 Januari 2027</p>
+    </div>
+  </footer>
+
+  <audio id="bgAudio" loop src="assets/music/background.mp3"></audio>
+
+  <script>
+    async function loadWeddingData() {
+      try {
+        const res = await fetch('wedding_data.json');
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return await res.json();
+      } catch (err) {
+        console.warn('Fallback data used:', err.message);
+        return {
+          couple: { groomName: 'Andika Pratama', groomShort: 'Andika', brideName: 'Aisyah Nur Fadhilah', brideShort: 'Aisyah', groomInstagram: 'andika.pratama', brideInstagram: 'aisyah.nur' },
+          parents: { groomFather: 'Bapak H. Rizky Pratama', groomMother: 'Ibu Hj. Siti Aminah', brideFather: 'Bapak Ahmad Fauzi', brideMother: 'Ibu Farida Hanum' },
+          quran: { arabic: 'وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ۚ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِّقَوْمٍ يَتَفَكَّرُونَ', translation: 'Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu pasangan dari jenismu sendiri, supaya kamu mendapat ketenangan dan ketentraman dari padanya, dan menjadikan di antaramu rasa kasih dan sayang. Sesungguhnya yang demikian itu benar-benar terdapat tanda-tanda bagi kaum yang berfikir.', verse: 'QS. Ar-Rum: 21', greeting: 'Bismillahirrahmanirrahim' },
+          date: { iso: '2025-07-27T08:00:00+07:00', display: 'Senin, 27 Juli 2025' },
+          events: [
+            { title: 'Akad Nikah', time: '08.00 - 10.00 WIB', location: 'Masjid Raya Raudhatul Jannah', address: 'Jl. Sudirman No. 31, Jakarta Utara', mapsUrl: 'https://maps.google.com/?q=Jl.+Sudirman+No.+31+Jakarta+Utara' },
+            { title: 'Resepsi', time: '11.00 - 14.00 WIB', location: 'Kediaman Mempelai Wanita', address: 'Jl. Melati No. 15, Jakarta Selatan', mapsUrl: 'https://maps.google.com/?q=Jl.+Melati+No.+15+Jakarta+Selatan' }
+          ],
+          loveStory: [
+            { title: 'Perkenalan', date: '14 Juni 2020', text: 'Kami dipertemukan di kampus, dari teman diskusi menjadi teman seperjuangan.' },
+            { title: 'Lamaran', date: '14 Juni 2024', text: 'Dengan izin kedua orang tua, kami memutuskan untuk melangkah lebih serius.' },
+            { title: 'Pernikahan', date: '27 Juli 2025', text: 'Insya Allah, kami akan mengikat janji suci di hadapan Allah dan keluarga.' }
+          ],
+          gallery: ['assets/photos/gallery-1.jpg','assets/photos/gallery-2.jpg','assets/photos/gallery-3.jpg','assets/photos/gallery-4.jpg','assets/photos/gallery-5.jpg','assets/photos/gallery-6.jpg'],
+          giftOptions: [
+            { bank: 'BCA', account: '1234567890', name: 'Andika Pratama' },
+            { bank: 'BRI', account: '0987654321', name: 'Aisyah Nur Fadhilah' },
+            { bank: 'DANA', account: '081234567890', name: 'Aisyah Nur Fadhilah' }
+          ],
+          music: { file: 'assets/music/background.mp3' }
+        };
+      }
+    }
+
+    async function loadComments() {
+      try {
+        const res = await fetch('comments.json');
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return await res.json();
+      } catch (e) { return []; }
+    }
+
+    function renderComments(comments) {
+      const list = document.getElementById('commentList');
+      list.innerHTML = '';
+      if (!comments.length) return;
+      const h = document.createElement('h3');
+      h.textContent = 'Ucapan & Doa';
+      h.style.cssText = 'font-family:Fraunces,serif;color:var(--moss);margin-bottom:1rem;';
+      list.appendChild(h);
+      comments.forEach(cm => {
+        const div = document.createElement('div');
+        div.className = 'comment';
+        div.innerHTML = `<div class="comment-name">${cm.name}</div><div class="comment-msg">${cm.message}</div><div class="comment-date">${cm.attendance || ''}</div>`;
+        list.appendChild(div);
+      });
+    }
+
+    function imgWithFallback(src, alt, cls) {
+      const img = document.createElement('img');
+      img.src = src; img.alt = alt; if (cls) img.className = cls;
+      img.onerror = () => {
+        const ph = document.createElement('div');
+        ph.className = 'photo-placeholder';
+        ph.textContent = 'Foto akan segera ditambahkan';
+        img.replaceWith(ph);
+      };
+      return img;
+    }
+
+    async function init() {
+      const data = await loadWeddingData();
+      const c = data.couple;
+
+      // Hero
+      document.getElementById('heroCouple').textContent = `${c.groomName} & ${c.brideName}`;
+      document.getElementById('heroDate').textContent = data.date.display;
+      document.title = `Undangan Pernikahan ${c.groomName} & ${c.brideName}`;
+      document.getElementById('footerNames').textContent = `${c.groomName} & ${c.brideName}`;
+      document.getElementById('footerDate').textContent = data.date.display;
+
+      // Calendar link (Google Calendar)
+      const iso = data.date.iso;
+      const start = iso.replace(/[-:]/g,'').replace('.000','') + 'Z'.replace('Z',''); // noop-ish
+      const gcalStart = iso.replace(/[-:]/g,'').slice(0,15) + '00Z';
+      const gcalEnd = iso.replace(/[-:]/g,'').slice(0,15) + '00Z';
+      const gcalUrl = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=Pernikahan+${encodeURIComponent(c.groomName)}+%26+${encodeURIComponent(c.brideName)}&dates=${gcalStart}/${gcalEnd}&details=${encodeURIComponent('Akad Nikah & Resepsi')}&location=${encodeURIComponent(data.events[0].location)}`;
+      document.getElementById('calendarBtn').href = gcalUrl;
+
+      // Countdown
+      const weddingDate = new Date(data.date.iso).getTime();
+      const updateCountdown = () => {
+        const now = new Date().getTime();
+        const dist = weddingDate - now;
+        if (dist < 0) { ['days','hours','minutes','seconds'].forEach(id => document.getElementById(id).textContent = '00'); return; }
+        const d = Math.floor(dist / (1000*60*60*24));
+        const h = Math.floor((dist % (1000*60*60*24)) / (1000*60*60));
+        const m = Math.floor((dist % (1000*60*60)) / (1000*60));
+        const s = Math.floor((dist % (1000*60)) / 1000);
+        document.getElementById('days').textContent = String(d).padStart(2,'0');
+        document.getElementById('hours').textContent = String(h).padStart(2,'0');
+        document.getElementById('minutes').textContent = String(m).padStart(2,'0');
+        document.getElementById('seconds').textContent = String(s).padStart(2,'0');
+      };
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+
+      // Couple
+      const parents = data.parents;
+      const coupleGrid = document.getElementById('coupleGrid');
+      const groomCard = document.createElement('div'); groomCard.className = 'couple-card';
+      groomCard.appendChild(imgWithFallback('assets/photos/groom.jpg', 'Foto Mempelai Pria', 'photo-img portrait'));
+      groomCard.innerHTML += `<h3>${c.groomName}</h3><p>Putra dari ${parents.groomFather} & ${parents.groomMother}</p><p class="ig">@${c.groomInstagram}</p>`;
+      const brideCard = document.createElement('div'); brideCard.className = 'couple-card';
+      brideCard.appendChild(imgWithFallback('assets/photos/bride.jpg', 'Foto Mempelai Wanita', 'photo-img portrait'));
+      brideCard.innerHTML += `<h3>${c.brideName}</h3><p>Putri dari ${parents.brideFather} & ${parents.brideMother}</p><p class="ig">@${c.brideInstagram}</p>`;
+      coupleGrid.appendChild(groomCard);
+      coupleGrid.appendChild(brideCard);
+
+      // Quran
+      const q = data.quran;
+      document.getElementById('quranGreeting').textContent = q.greeting;
+      document.getElementById('quranArabic').textContent = q.arabic;
+      document.getElementById('quranTranslation').textContent = q.translation;
+      document.getElementById('quranCitation').textContent = q.verse;
+
+      // Schedule
+      const scheduleGrid = document.getElementById('scheduleGrid');
+      data.events.forEach(ev => {
+        const div = document.createElement('div');
+        div.className = 'event';
+        div.innerHTML = `
+          <div class="event-title">${ev.title}</div>
+          <div class="event-time">${ev.time}</div>
+          <div class="event-loc">${ev.location}</div>
+          <div class="event-addr">${ev.address}</div>
+          <a href="${ev.mapsUrl}" target="_blank" rel="noopener">Lihat di Maps</a>
+        `;
+        scheduleGrid.appendChild(div);
+      });
+
+      // Love story
+      const storyTimeline = document.getElementById('storyTimeline');
+      data.loveStory.forEach(s => {
+        const div = document.createElement('div');
+        div.className = 'timeline-item';
+        div.innerHTML = `<div class="timeline-title">${s.title}</div><div class="timeline-date">${s.date}</div><div class="timeline-text">${s.text}</div>`;
+        storyTimeline.appendChild(div);
+      });
+
+      // Gallery
+      const galleryGrid = document.getElementById('galleryGrid');
+      data.gallery.forEach((url, i) => {
+        galleryGrid.appendChild(imgWithFallback(url, `Galeri ${i+1}`));
+      });
+
+      // Gift
+      const giftGrid = document.getElementById('giftGrid');
+      data.giftOptions.forEach(g => {
+        const row = document.createElement('div');
+        row.className = 'gift-row';
+        row.innerHTML = `
+          <div>
+            <div class="gift-bank">${g.bank}</div>
+            <div class="gift-name">${g.name}</div>
+          </div>
+          <div style="display:flex;align-items:center;gap:0.75rem;">
+            <span class="gift-account">${g.account}</span>
+            <button class="btn-copy" data-account="${g.account}">Salin</button>
+          </div>
+        `;
+        giftGrid.appendChild(row);
+      });
+      document.querySelectorAll('.btn-copy').forEach(btn => {
+        btn.addEventListener('click', async () => {
+          try {
+            await navigator.clipboard.writeText(btn.dataset.account);
+            btn.textContent = 'Tersalin'; btn.classList.add('copied');
+            setTimeout(() => { btn.textContent = 'Salin'; btn.classList.remove('copied'); }, 2000);
+          } catch (e) { btn.textContent = 'Gagal'; }
+        });
+      });
+
+      // Comments load
+      const comments = await loadComments();
+      renderComments(comments);
+
+      // RSVP
+      document.getElementById('rsvpForm').addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const name = document.getElementById('guestName').value;
+        const attendance = document.getElementById('attendance').value;
+        const msg = document.getElementById('specialMessage').value;
+        const newComment = { name, attendance, message: msg, date: new Date().toLocaleDateString('id-ID') };
+        try {
+          await fetch('/api/comment', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(newComment)
+          });
+        } catch (e) { console.warn('Gagal simpan komentar:', e); }
+        const existing = await loadComments();
+        renderComments(existing);
+        document.getElementById('rsvpForm').style.display = 'none';
+        document.getElementById('rsvpSuccess').style.display = 'block';
+      });
+
+      // Open invitation
+      document.getElementById('openInvitationBtn').addEventListener('click', () => {
+        document.getElementById('heroSection').style.display = 'none';
+        document.querySelectorAll('.hidden-section').forEach(sec => sec.classList.remove('hidden-section'));
+        document.getElementById('floatNav').classList.add('visible');
+        const audio = document.getElementById('bgAudio');
+        audio.play().catch(() => {});
+        document.getElementById('musicToggle').textContent = '■';
+      });
+
+      // Music toggle
+      const audio = document.getElementById('bgAudio');
+      const musicToggle = document.getElementById('musicToggle');
+      let playing = false;
+      audio.addEventListener('play', () => { playing = true; musicToggle.textContent = '■'; });
+      audio.addEventListener('pause', () => { playing = false; musicToggle.textContent = '♪'; });
+      musicToggle.addEventListener('click', () => {
+        if (playing) { audio.pause(); audio.currentTime = 0; }
+        else { audio.play().catch(() => {}); }
+      });
+    }
+
+    init();
+  </script>
+</body>
+</html>
